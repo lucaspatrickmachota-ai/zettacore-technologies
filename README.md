@@ -1,4 +1,4 @@
-# Lucas Patrick Blunk
+# Lucas Patrick Machota
 ### Junior Software Development · Cybersecurity
 
 I'm building practical foundations in software development and cybersecurity through structured learning, experimentation, and documented projects. I'm based in Spain and interested in junior opportunities where I can keep learning, contribute carefully, and grow as an engineer.
