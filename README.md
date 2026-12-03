@@ -11,6 +11,13 @@ I'm building practical foundations in software development and cybersecurity thr
 
 ## Featured projects
 
+### Bristol & Associates — Malware Incident Response & Digital Forensics
+A bilingual training-lab case study covering malware threat assessment, endpoint firewall concepts, router firmware review, evidence handling, and chain-of-custody documentation. The repository clearly separates learner-confirmed actions from scenario recommendations and unverified steps.
+
+- **Case study:** [Bristol & Associates](projects/bristol-and-associates/README.md)
+- **Scope:** fictional training scenario; not a real client engagement or independent forensic examination.
+
+
 ### SENTINEL — Cybersecurity learning MVP
 A security-focused web application exploring URL-analysis workflows, application testing, and deployment. This is a personal learning MVP, not a certified security product.
 
